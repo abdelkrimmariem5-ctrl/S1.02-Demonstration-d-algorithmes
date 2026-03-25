@@ -1,0 +1,11 @@
+# Compiled object files
+*.o
+
+# Executables
+*.exe
+insertioncode
+sort
+selection
+quicksort
+modifquicksort
+bubble

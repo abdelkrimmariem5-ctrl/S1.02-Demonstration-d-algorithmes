@@ -1,0 +1,10 @@
+Min:␣0␣Max :␣1024000
+
+ nombre d'éléments␣1000
+ And ␣it␣ took ␣0␣ microseconds ␣to␣ calculate ␣it
+1000 0
+Min:␣0␣Max :␣5120000
+
+ nombre d'éléments␣5000
+ And ␣it␣ took ␣8855␣ microseconds ␣to␣ calculate ␣it
+5000 8855
